@@ -1603,6 +1603,7 @@ class CompatibilityGuardTests(BaseCase):
             # Agent coordination instructions are not source markdown; the
             # "Worklog Governance" section landed there after the P5 base.
             ":!AGENTS.md",
+            ":!CLAUDE.md",
             # Exact files only; the dedicated Atlas test pins every byte.
             *(f":!{path}" for path in ATLAS_RECONSTRUCTION_SHA256),
         )
