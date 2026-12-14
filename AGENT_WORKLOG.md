@@ -599,3 +599,9 @@ Next eligible action: verify the published branch and applicable CI, then return
 Agent: Gary (OpenAI). With owner authorization, resolved the append-only worklog conflict for Atlas PR #36. Preserved the current main worklog byte-for-byte, followed by the earlier Atlas entries in their original order. No Atlas prose, source guard, test, workflow, or concept classification was changed by the conflict resolution.
 
 Validation: verified the merge scope, historical byte preservation, and exact identities of the four Atlas documents and their tests. Exact-head Corpus CI is required before merge. The earlier review does not cover this integration commit.
+
+### 2026-12-14 - Time & TIME
+
+- Agent: ChatGPT. Made Claude Code an explicitly assigned implementation option and added routine Grok review under the Codex review rules.
+- Context: Questions about the advertised Claude Max 5×/20× usage and the [TIME interview](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/). Time didn’t add up. TIME didn’t ring true.
+- Files: `AGENTS.md`, `CLAUDE.md`, and this worklog. Checked the documentation diff and exact worklog prefix. No runtime, access, or subscription settings changed.
