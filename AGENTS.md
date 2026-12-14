@@ -22,8 +22,12 @@ AI agents must not treat prior AI-assisted discussion as independent authorship,
 
 Final authority remains with the user / repository owner.
 
-### Claude Code
-Use Claude Code for routine engineering and repo-local maintenance:
+### Routine Implementation
+
+Assign a routine implementation agent for each approved task. Claude Code may
+fill this role when explicitly assigned; it is not the default.
+
+Approved routine work includes:
 - Markdown file movement only when explicitly instructed
 - JSON / CSV transformation
 - link checks
@@ -33,7 +37,7 @@ Use Claude Code for routine engineering and repo-local maintenance:
 - build or formatting support if applicable
 - mechanical repository maintenance
 
-Claude Code must not decide:
+The implementation agent must not decide:
 - MWE model classification
 - OSF priority
 - formal Model / Cross / Log / Protocol / Draft status
@@ -52,8 +56,14 @@ Reserve Codex for boundary-sensitive repository work:
 - OSF / GitHub / website alignment
 - metadata architecture
 - high-risk batch edits
-- review of Claude Code output
+- review of the implementation agent's output
 - scripts that encode MWE classification or public-exclusion logic
+
+### Grok
+
+Grok may review routine repository updates when assigned. Apply the same
+rules as for Codex reviews, including scope, evidence, independence, and
+approval. Review only material authorized for that reviewer.
 
 ## Relation Status Rules
 
